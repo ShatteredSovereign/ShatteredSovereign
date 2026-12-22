@@ -22,4 +22,3 @@ Architect & Founder at Infinite Systems, LLC (Feb 2026–present), where I direc
 - [Instagram (@tylergtolbert)](https://www.instagram.com/tylergtolbert)
 - [Bluesky](https://bsky.app/profile/tylertolbertai.bsky.social)
 - [Hacker News](https://news.ycombinator.com/user?id=TylerGTolbert)
-- [Reddit (u/Shattered_Sovereign)](https://www.reddit.com/user/Shattered_Sovereign/)
