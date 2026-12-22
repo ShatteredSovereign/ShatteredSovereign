@@ -4,11 +4,14 @@
 
 I design privacy-first AI systems and apply public-accounting judgment to how they're built and controlled. Based in Lake Charles, Louisiana.
 
-Architect & Founder at Infinite Systems, LLC (Feb 2026–present), where I directed the AI-assisted build of The Infinite OS — a privacy-first, AI-native operating environment of 314,000+ lines across 9 TypeScript extensions. Previously Staff Accountant at Childress & Castille, CPAs (Nov 2021–Feb 2026). U.S. Army Combat Medic (68W), 2012–2015. B.S. Accounting, McNeese State University, 2020.
+Architect & Founder at Infinite Systems, LLC (Feb 2026–present), where I direct the AI-assisted build of a local, privacy-first AI system that keeps its data on the machine it runs on. Previously Staff Accountant at Childress & Castille, CPAs (Nov 2021–Feb 2026). U.S. Army Combat Medic (68W), 2012–2015. B.S. Accounting, McNeese State University, 2020.
 
 ## Public work
 
-- [Sovereign MCP Auditor](https://github.com/ShatteredSovereign/sovereign-mcp-auditor) — a free, open-source traffic inspector for Model Context Protocol servers.
+- [Sovereign MCP Auditor](https://github.com/ShatteredSovereign/sovereign-mcp-auditor): a free, open-source VS Code and Cursor extension that logs MCP traffic, shows latency and errors per server, and pattern-scans local MCP server source.
+- [sovereign-ooxml-text-extract](https://github.com/ShatteredSovereign/sovereign-ooxml-text-extract): dependency-free text extraction from .docx, .xlsx and .pptx files in Node.js, with size and entry-count limits against zip bombs.
+- [sovereign-llm-stream-parsers](https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers): dependency-free SSE stream parsers and tool-call accumulation for OpenAI-compatible and Anthropic streaming APIs, in TypeScript.
+- [sovereign-repo-guardrails](https://github.com/ShatteredSovereign/sovereign-repo-guardrails): small command-line checks that keep a repository honest: secret scan, dead exports, dependency audit, and code-smell ratchets.
 
 ## Links
 
