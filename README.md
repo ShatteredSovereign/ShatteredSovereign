@@ -18,6 +18,8 @@ Architect & Founder at Infinite Systems, LLC (Feb 2026–present), where I direc
 - [X (@TylerGTolbert)](https://x.com/TylerGTolbert)
 - [Substack](https://tylergtolbert.substack.com)
 - [npm (~shatteredsovereign)](https://www.npmjs.com/~shatteredsovereign)
+- [VS Code Marketplace](https://marketplace.visualstudio.com/publishers/TylerTolbert)
+- [Open VSX](https://open-vsx.org/namespace/TylerTolbert)
 - [LinkedIn](https://www.linkedin.com/in/tyler-tolbert-94ba631a3)
 - [Instagram (@tylergtolbert)](https://www.instagram.com/tylergtolbert)
 - [Bluesky](https://bsky.app/profile/tylertolbertai.bsky.social)
