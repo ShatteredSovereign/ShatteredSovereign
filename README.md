@@ -8,14 +8,18 @@ Architect & Founder at Infinite Systems, LLC (Feb 2026–present), where I direc
 
 ## Public work
 
-- [Sovereign MCP Auditor](https://github.com/ShatteredSovereign/sovereign-mcp-auditor): a free, open-source VS Code and Cursor extension that logs MCP traffic, shows latency and errors per server, and pattern-scans local MCP server source.
+- [Sovereign MCP Auditor](https://github.com/ShatteredSovereign/sovereign-mcp-auditor): a free, open-source VS Code and Grok Build extension that logs MCP traffic, shows latency and errors per server, and pattern-scans local MCP server source. Its read-only command-line scan also reads the MCP configs of Claude Desktop, Claude Code, Windsurf, Devin, OpenClaw and Hermes Agent.
 - [sovereign-ooxml-text-extract](https://github.com/ShatteredSovereign/sovereign-ooxml-text-extract): dependency-free text extraction from .docx, .xlsx and .pptx files in Node.js, with size and entry-count limits against zip bombs.
 - [sovereign-llm-stream-parsers](https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers): dependency-free SSE stream parsers and tool-call accumulation for OpenAI-compatible and Anthropic streaming APIs, in TypeScript.
 - [sovereign-repo-guardrails](https://github.com/ShatteredSovereign/sovereign-repo-guardrails): small command-line checks that keep a repository honest: secret scan, dead exports, dependency audit, and code-smell ratchets.
+- [sovereign-pdf-extract](https://github.com/ShatteredSovereign/sovereign-pdf-extract): local-first PDF and offline OCR text extraction with review flags, bounding-box citations and sandboxing of hostile PDFs.
+- [sovereign-accounting](https://github.com/ShatteredSovereign/sovereign-accounting): local-first double-entry bookkeeping CLI where agents propose, code checks, and only people sign. Pre-alpha.
 
 ## Links
 
+- [Link hub](https://shatteredsovereign.github.io/tylertolbert-links/)
 - [X (@TylerGTolbert)](https://x.com/TylerGTolbert)
+- [Threads (@tylertolbertai)](https://www.threads.net/@tylertolbertai)
 - [Substack](https://tylergtolbert.substack.com)
 - [npm (~shatteredsovereign)](https://www.npmjs.com/~shatteredsovereign)
 - [VS Code Marketplace](https://marketplace.visualstudio.com/publishers/TylerTolbert)
