@@ -29,7 +29,7 @@ Architect & Founder at Infinite Systems, LLC (Feb 2026–present), where I direc
 
 ## Links
 
-- [Infinite Systems LLC](https://infinite-systems.vercel.app)
+- [Infinite Systems LLC](https://infinitesystems.org)
 - [Link hub](https://shatteredsovereign.github.io/tylertolbert-links/)
 - [X (@TylerGTolbert)](https://x.com/TylerGTolbert)
 - [Threads (@tylergtolbert)](https://www.threads.net/@tylergtolbert)
