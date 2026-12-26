@@ -8,8 +8,6 @@ Architect & Founder at Infinite Systems, LLC (Feb 2026–present), where I direc
 
 ## Public work
 
-### Published on npm
-
 - [Sovereign MCP Auditor](https://github.com/ShatteredSovereign/sovereign-mcp-auditor) ([npm](https://www.npmjs.com/package/sovereign-mcp-auditor)): a free, open-source VS Code and Grok Build extension that logs MCP traffic, shows latency and errors per server, and pattern-scans local MCP server source. Its read-only command-line scan also reads the MCP configs of Claude Desktop, Claude Code, Windsurf, Devin, OpenClaw and Hermes Agent.
 - [sovereign-llm-stream-parsers](https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers) ([npm](https://www.npmjs.com/package/sovereign-llm-stream-parsers)): dependency-free TypeScript SSE stream parsers and tool-call accumulators for OpenAI Chat Completions, OpenAI and xAI Responses API, Anthropic Messages, and native Google Gemini.
 - [sovereign-ooxml-text-extract](https://github.com/ShatteredSovereign/sovereign-ooxml-text-extract) ([npm](https://www.npmjs.com/package/sovereign-ooxml-text-extract)): dependency-free text extraction from .docx, .xlsx and .pptx files in Node.js, with size and entry-count limits against zip bombs.
@@ -30,10 +28,6 @@ Architect & Founder at Infinite Systems, LLC (Feb 2026–present), where I direc
 - [sovereign-time-billing](https://github.com/ShatteredSovereign/sovereign-time-billing) ([npm](https://www.npmjs.com/package/sovereign-time-billing)): CPA time, WIP, billing, retainer and trust (IOLTA), and accounts receivable engine, standalone or bolted into sovereign-accounting.
 - [sovereign-tax-research](https://github.com/ShatteredSovereign/sovereign-tax-research) ([npm](https://www.npmjs.com/package/sovereign-tax-research)): CPA primary-authority tax research engine with deterministic citation verification, client-pinned bookmarks, and per-partner playbooks.
 - [sovereign-eforms](https://github.com/ShatteredSovereign/sovereign-eforms) ([npm](https://www.npmjs.com/package/sovereign-eforms)): 1099, 1098, W-2/W-3 and W-9/TIN information returns engine with IRS IRIS XML and SSA EFW2 output, standalone or bolted into sovereign-accounting.
-
-### Not on npm
-
-- [tylertolbert-links](https://github.com/ShatteredSovereign/tylertolbert-links): source for my personal link hub, a static page published with GitHub Pages at [shatteredsovereign.github.io/tylertolbert-links](https://shatteredsovereign.github.io/tylertolbert-links/).
 
 ## Links
 
