@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
   <title id="t">Infinite Systems LLC - Sovereign Suite</title>
-  <desc id="d">Local-first accounting, tax, payroll and CPA workpapers. Auditable MIT core. Perpetual ownership. Explore infinitesystems.org.</desc>
+  <desc id="d">Local-first accounting, tax, payroll and CPA workpapers. Source-available code. Perpetual ownership. Explore infinitesystems.org.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0C0C10"/>
@@ -61,13 +61,13 @@
     <text x="224" y="80" font-size="15" font-weight="600" letter-spacing="4.2" fill="#D4AF37">INFINITE SYSTEMS LLC</text>
     <text x="222" y="128" font-size="52" font-weight="700" letter-spacing="-1" fill="#F3F1F8">Sovereign Suite</text>
     <text x="224" y="160" font-size="19" font-weight="400" fill="#CFC9DC">Local-first accounting, tax, payroll and CPA workpapers.</text>
-    <text x="224" y="186" font-size="19" font-weight="400" fill="#948CA8">Auditable MIT core. Perpetual ownership.</text>
+    <text x="224" y="186" font-size="19" font-weight="400" fill="#948CA8">Source-available code. Perpetual ownership.</text>
   </g>
 
   <g class="mono" font-size="13.5" font-weight="500">
     <g transform="translate(224 204)">
       <rect width="112" height="30" rx="15" fill="#1B1626" stroke="#3B2667"/>
-      <text x="56" y="20" text-anchor="middle" fill="#E6C77A">10 Modules</text>
+      <text x="56" y="20" text-anchor="middle" fill="#E6C77A">11 Modules</text>
     </g>
     <g transform="translate(346 204)">
       <rect width="86" height="30" rx="15" fill="#1B1626" stroke="#3B2667"/>
